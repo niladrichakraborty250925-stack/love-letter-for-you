@@ -351,7 +351,8 @@
     yesBtn.addEventListener('click', (e) => {
       e.stopPropagation();
 
-      const music = new Audio('https://cdn.pixabay.com/download/audio/2022/05/27/audio_1808fbf07a.mp3'); 
+      const music = new Audio('song.mp3');
+          
       music.loop = true;
       music.volume = 0.5;
       music.play().catch(err => console.log("Audio play blocked:", err));
